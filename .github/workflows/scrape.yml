@@ -1,0 +1,42 @@
+name: Scrape lodowisk
+
+# Uruchamiane co 15 minut (minuty przesunięte o 3, aby ominąć szczyty
+# na githubowych runnerach). Repozytorium musi być PUBLICZNE —
+# wtedy minuty GitHub Actions są bezpłatne bez limitu 2000 min/mies.
+on:
+  schedule:
+    - cron: "3,18,33,48 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pobierz dane (KSOS + Google Popular Times best-effort)
+        run: python scraper.py
+
+      - name: Zapisz data.json i history.jsonl
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json history.jsonl
+          if git diff --staged --quiet; then
+            echo "Brak zmian do zapisania"
+          else
+            git commit -m "chore: dane lodowisk $(date -u +%H:%M) UTC"
+            git push
+          fi
