@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:50:23+01:00",
+ "generated_at": "2026-12-17T15:21:52+01:00",
  "venues": [
   {
    "id": "lodowa-arena-ksos",
@@ -43,14 +43,14 @@
    },
    "hours_note": "Sesje dla klientów indywidualnych wg harmonogramu (przerwy między sesjami); w dni powszednie dodatkowa dłuższa przerwa ok. 14:30-19:00",
    "source_url": "https://centrum.ksos.pl/lodowisko/",
-   "checked_at": "2026-12-17T14:50:23+01:00",
+   "checked_at": "2026-12-17T15:21:52+01:00",
    "open_now": false,
    "today_hours": "08:30–22:30 (sesje z przerwami)",
    "congestion": {
-    "score": 97,
+    "score": 100,
     "label": "Bardzo oblegane",
     "source": "ksos-online",
-    "detail": "Sesja 19:00–20:00: wolnych miejsc online 2/60"
+    "detail": "Sesja 19:00–20:00: pula online wyprzedana (kolejka)"
    },
    "ksos": {
     "capacity_online": 60,
@@ -451,16 +451,16 @@
       "date": "2026-12-17",
       "start": "19:00",
       "end": "20:00",
-      "free": 2,
-      "queue": false,
+      "free": null,
+      "queue": true,
       "status": "public"
      },
      {
       "date": "2026-12-17",
       "start": "20:15",
       "end": "21:15",
-      "free": 1,
-      "queue": false,
+      "free": null,
+      "queue": true,
       "status": "public"
      },
      {
@@ -635,7 +635,7 @@
       "date": "2026-12-19",
       "start": "16:45",
       "end": "17:45",
-      "free": 56,
+      "free": 54,
       "queue": false,
       "status": "public"
      },
@@ -1422,7 +1422,7 @@
    },
    "hours_note": "Ostatnie wejście na 1 h przed zamknięciem",
    "source_url": "https://ice-park.pl/karty-sportowe/",
-   "checked_at": "2026-12-17T14:50:23+01:00",
+   "checked_at": "2026-12-17T15:21:52+01:00",
    "open_now": true,
    "today_hours": "09:00–21:00",
    "congestion": {
@@ -1436,7 +1436,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-17T14:50:23+01:00"
+    "fetched_at": "2026-12-17T15:21:52+01:00"
    },
    "note": "Ostatnie wejście na 1 h przed zamknięciem"
   },
@@ -1453,7 +1453,7 @@
    "weekly_hours": null,
    "hours_note": "Godziny ślizgawek publicznych zmienne w zależności od treningów i meczów — sprawdź aktualny tydzień na stronie ZIS",
    "source_url": "https://zis.krakow.pl/lodowisko-cracovii/",
-   "checked_at": "2026-12-17T14:50:23+01:00",
+   "checked_at": "2026-12-17T15:21:52+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1467,7 +1467,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-17T14:50:23+01:00"
+    "fetched_at": "2026-12-17T15:21:52+01:00"
    },
    "note": "Godziny ślizgawek publicznych zmienne w zależności od treningów i meczów — sprawdź aktualny tydzień na stronie ZIS"
   },
@@ -1513,7 +1513,7 @@
    },
    "hours_note": "Wejścia co 45 min; w ferie i święta jak w weekendy",
    "source_url": "https://nck.krakow.pl/",
-   "checked_at": "2026-12-17T14:50:23+01:00",
+   "checked_at": "2026-12-17T15:21:52+01:00",
    "open_now": true,
    "today_hours": "13:00–20:30",
    "congestion": {
@@ -1539,7 +1539,7 @@
    "weekly_hours": null,
    "hours_note": "Obiekt sezonowy — aktualne godziny publikuje TAURON Arena w komunikatach (w poprzednich sezonach codziennie 9:00-21:00)",
    "source_url": "https://tauronarenakrakow.pl/",
-   "checked_at": "2026-12-17T14:50:23+01:00",
+   "checked_at": "2026-12-17T15:21:52+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1553,7 +1553,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-17T14:50:23+01:00"
+    "fetched_at": "2026-12-17T15:21:52+01:00"
    },
    "note": "Obiekt sezonowy — aktualne godziny publikuje TAURON Arena w komunikatach (w poprzednich sezonach codziennie 9:00-21:00)"
   },
@@ -1562,15 +1562,15 @@
    "name": "Lodowisko Daisy",
    "address": "ul. Morelowa 26A",
    "district": "Wola Justowska",
-   "multisport": null,
-   "multisport_note": "Brak potwierdzonej informacji o MultiSport",
+   "multisport": true,
+   "multisport_note": "Akceptuje karty MultiSport",
    "website": null,
    "tickets_url": null,
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Lodowisko+Daisy+ul.+Morelowa+26A+Krak%C3%B3w",
    "weekly_hours": null,
    "hours_note": "Obiekt sezonowy (grudzień-luty) — godziny u operatora",
    "source_url": null,
-   "checked_at": "2026-12-17T14:50:23+01:00",
+   "checked_at": "2026-12-17T15:21:52+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1584,7 +1584,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-17T14:50:23+01:00"
+    "fetched_at": "2026-12-17T15:21:52+01:00"
    },
    "note": "Obiekt sezonowy (grudzień-luty) — godziny u operatora"
   },
@@ -1594,14 +1594,14 @@
    "address": "ul. Rostafińskiego (Miasteczko Studenckie AGH)",
    "district": "Krowodrza",
    "multisport": null,
-   "multisport_note": "Brak potwierdzonej informacji o MultiSport",
+   "multisport_note": "Prawdopodobnie akceptuje MultiSport — wymaga potwierdzenia",
    "website": null,
    "tickets_url": null,
    "maps_url": "https://www.google.com/maps/search/?api=1&query=Lodowisko+Origo+AGH+ul.+Rostafi%C5%84skiego+%28Miasteczko+Studenckie+AGH%29+Krak%C3%B3w",
    "weekly_hours": null,
    "hours_note": "Obiekt sezonowy przy Miasteczku Studenckim AGH — godziny u operatora",
    "source_url": null,
-   "checked_at": "2026-12-17T14:50:23+01:00",
+   "checked_at": "2026-12-17T15:21:52+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1615,7 +1615,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-17T14:50:23+01:00"
+    "fetched_at": "2026-12-17T15:21:52+01:00"
    },
    "note": "Obiekt sezonowy przy Miasteczku Studenckim AGH — godziny u operatora"
   }
