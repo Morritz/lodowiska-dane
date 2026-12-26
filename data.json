@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:58:54+01:00",
+ "generated_at": "2026-12-26T13:49:15+01:00",
  "venues": [
   {
    "id": "lodowa-arena-ksos",
@@ -43,7 +43,7 @@
    },
    "hours_note": "Sesje dla klientów indywidualnych wg harmonogramu (przerwy między sesjami); w dni powszednie dodatkowa dłuższa przerwa ok. 14:30-19:00",
    "source_url": "https://centrum.ksos.pl/lodowisko/",
-   "checked_at": "2026-12-26T06:58:54+01:00",
+   "checked_at": "2026-12-26T13:49:15+01:00",
    "open_now": false,
    "today_hours": "16:45–22:45 (sesje z przerwami)",
    "congestion": {
@@ -333,7 +333,7 @@
       "end": "17:15",
       "free": null,
       "queue": false,
-      "status": "public"
+      "status": "zajeta"
      },
      {
       "date": "2026-12-23",
@@ -341,7 +341,7 @@
       "end": "18:30",
       "free": null,
       "queue": false,
-      "status": "public"
+      "status": "zajeta"
      },
      {
       "date": "2026-12-23",
@@ -427,15 +427,15 @@
       "date": "2026-12-26",
       "start": "18:00",
       "end": "19:00",
-      "free": 18,
-      "queue": false,
+      "free": null,
+      "queue": true,
       "status": "public"
      },
      {
       "date": "2026-12-26",
       "start": "19:15",
       "end": "20:15",
-      "free": 58,
+      "free": 33,
       "queue": false,
       "status": "public"
      },
@@ -483,7 +483,7 @@
       "date": "2026-12-27",
       "start": "11:45",
       "end": "12:45",
-      "free": 42,
+      "free": 33,
       "queue": false,
       "status": "public"
      },
@@ -507,7 +507,7 @@
       "date": "2026-12-27",
       "start": "15:30",
       "end": "16:30",
-      "free": 58,
+      "free": 56,
       "queue": false,
       "status": "public"
      },
@@ -635,7 +635,7 @@
       "date": "2026-12-28",
       "start": "19:00",
       "end": "20:00",
-      "free": 60,
+      "free": 58,
       "queue": false,
       "status": "public"
      },
@@ -819,6 +819,22 @@
       "date": "2026-12-30",
       "start": "15:00",
       "end": "16:00",
+      "free": null,
+      "queue": false,
+      "status": "zajeta"
+     },
+     {
+      "date": "2026-12-30",
+      "start": "16:15",
+      "end": "17:15",
+      "free": null,
+      "queue": false,
+      "status": "zajeta"
+     },
+     {
+      "date": "2026-12-30",
+      "start": "17:30",
+      "end": "18:30",
       "free": null,
       "queue": false,
       "status": "zajeta"
@@ -1221,9 +1237,9 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-26T06:58:54+01:00"
+    "fetched_at": "2026-12-26T13:49:15+01:00"
    },
-   "note": "Błąd pobierania harmonogramu KSOS — pokazano ostatnie znane dane"
+   "note": "Sesje dla klientów indywidualnych wg harmonogramu (przerwy między sesjami); w dni powszednie dodatkowa dłuższa przerwa ok. 14:30-19:00"
   },
   {
    "id": "ice-park-jordana",
@@ -1267,8 +1283,8 @@
    },
    "hours_note": "Ostatnie wejście na 1 h przed zamknięciem",
    "source_url": "https://ice-park.pl/karty-sportowe/",
-   "checked_at": "2026-12-26T06:58:54+01:00",
-   "open_now": false,
+   "checked_at": "2026-12-26T13:49:15+01:00",
+   "open_now": true,
    "today_hours": "09:00–22:00",
    "congestion": {
     "score": null,
@@ -1281,7 +1297,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-26T06:58:54+01:00"
+    "fetched_at": "2026-12-26T13:49:15+01:00"
    },
    "note": "Ostatnie wejście na 1 h przed zamknięciem"
   },
@@ -1298,7 +1314,7 @@
    "weekly_hours": null,
    "hours_note": "Godziny ślizgawek publicznych zmienne w zależności od treningów i meczów — sprawdź aktualny tydzień na stronie ZIS",
    "source_url": "https://zis.krakow.pl/lodowisko-cracovii/",
-   "checked_at": "2026-12-26T06:58:54+01:00",
+   "checked_at": "2026-12-26T13:49:15+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1312,7 +1328,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-26T06:58:54+01:00"
+    "fetched_at": "2026-12-26T13:49:15+01:00"
    },
    "note": "Godziny ślizgawek publicznych zmienne w zależności od treningów i meczów — sprawdź aktualny tydzień na stronie ZIS"
   },
@@ -1358,8 +1374,8 @@
    },
    "hours_note": "Wejścia co 45 min; w ferie i święta jak w weekendy",
    "source_url": "https://nck.krakow.pl/",
-   "checked_at": "2026-12-26T06:58:54+01:00",
-   "open_now": false,
+   "checked_at": "2026-12-26T13:49:15+01:00",
+   "open_now": true,
    "today_hours": "09:00–20:30",
    "congestion": {
     "score": null,
@@ -1384,7 +1400,7 @@
    "weekly_hours": null,
    "hours_note": "Obiekt sezonowy — aktualne godziny publikuje TAURON Arena w komunikatach (w poprzednich sezonach codziennie 9:00-21:00)",
    "source_url": "https://tauronarenakrakow.pl/",
-   "checked_at": "2026-12-26T06:58:54+01:00",
+   "checked_at": "2026-12-26T13:49:15+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1398,7 +1414,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-26T06:58:54+01:00"
+    "fetched_at": "2026-12-26T13:49:15+01:00"
    },
    "note": "Obiekt sezonowy — aktualne godziny publikuje TAURON Arena w komunikatach (w poprzednich sezonach codziennie 9:00-21:00)"
   },
@@ -1415,7 +1431,7 @@
    "weekly_hours": null,
    "hours_note": "Obiekt sezonowy (grudzień-luty) — godziny u operatora",
    "source_url": null,
-   "checked_at": "2026-12-26T06:58:54+01:00",
+   "checked_at": "2026-12-26T13:49:15+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1429,7 +1445,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-26T06:58:54+01:00"
+    "fetched_at": "2026-12-26T13:49:15+01:00"
    },
    "note": "Obiekt sezonowy (grudzień-luty) — godziny u operatora"
   },
@@ -1446,7 +1462,7 @@
    "weekly_hours": null,
    "hours_note": "Obiekt sezonowy przy Miasteczku Studenckim AGH — godziny u operatora",
    "source_url": null,
-   "checked_at": "2026-12-26T06:58:54+01:00",
+   "checked_at": "2026-12-26T13:49:15+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1460,7 +1476,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-26T06:58:54+01:00"
+    "fetched_at": "2026-12-26T13:49:15+01:00"
    },
    "note": "Obiekt sezonowy przy Miasteczku Studenckim AGH — godziny u operatora"
   }
