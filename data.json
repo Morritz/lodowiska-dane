@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:43:16+01:00",
+ "generated_at": "2026-12-29T20:13:09+01:00",
  "venues": [
   {
    "id": "lodowa-arena-ksos",
@@ -43,14 +43,14 @@
    },
    "hours_note": "Sesje dla klientów indywidualnych wg harmonogramu (przerwy między sesjami); w dni powszednie dodatkowa dłuższa przerwa ok. 14:30-19:00",
    "source_url": "https://centrum.ksos.pl/lodowisko/",
-   "checked_at": "2026-12-29T12:43:16+01:00",
-   "open_now": true,
+   "checked_at": "2026-12-29T20:13:09+01:00",
+   "open_now": false,
    "today_hours": "08:30–22:30 (sesje z przerwami)",
    "congestion": {
     "score": 100,
     "label": "Bardzo oblegane",
     "source": "ksos-online",
-    "detail": "Sesja 12:30–13:30: pula online wyprzedana (kolejka)"
+    "detail": "Sesja 20:15–21:15: pula online wyprzedana (kolejka)"
    },
    "ksos": {
     "capacity_online": 60,
@@ -229,7 +229,7 @@
       "end": "17:15",
       "free": null,
       "queue": false,
-      "status": "zajeta"
+      "status": "public"
      },
      {
       "date": "2026-12-29",
@@ -237,7 +237,7 @@
       "end": "18:30",
       "free": null,
       "queue": false,
-      "status": "zajeta"
+      "status": "public"
      },
      {
       "date": "2026-12-29",
@@ -251,15 +251,15 @@
       "date": "2026-12-29",
       "start": "20:15",
       "end": "21:15",
-      "free": 44,
-      "queue": false,
+      "free": null,
+      "queue": true,
       "status": "public"
      },
      {
       "date": "2026-12-29",
       "start": "21:30",
       "end": "22:30",
-      "free": 60,
+      "free": 53,
       "queue": false,
       "status": "public"
      },
@@ -283,7 +283,7 @@
       "date": "2026-12-30",
       "start": "08:30",
       "end": "09:30",
-      "free": 58,
+      "free": 51,
       "queue": false,
       "status": "public"
      },
@@ -291,7 +291,7 @@
       "date": "2026-12-30",
       "start": "10:00",
       "end": "11:00",
-      "free": 55,
+      "free": 28,
       "queue": false,
       "status": "public"
      },
@@ -299,7 +299,7 @@
       "date": "2026-12-30",
       "start": "11:15",
       "end": "12:15",
-      "free": 50,
+      "free": 28,
       "queue": false,
       "status": "public"
      },
@@ -307,7 +307,7 @@
       "date": "2026-12-30",
       "start": "12:30",
       "end": "13:30",
-      "free": 49,
+      "free": 38,
       "queue": false,
       "status": "public"
      },
@@ -315,7 +315,7 @@
       "date": "2026-12-30",
       "start": "13:30",
       "end": "14:30",
-      "free": 55,
+      "free": 43,
       "queue": false,
       "status": "public"
      },
@@ -331,23 +331,23 @@
       "date": "2026-12-30",
       "start": "16:15",
       "end": "17:15",
-      "free": null,
+      "free": 46,
       "queue": false,
-      "status": "zajeta"
+      "status": "public"
      },
      {
       "date": "2026-12-30",
       "start": "17:30",
       "end": "18:30",
-      "free": null,
+      "free": 60,
       "queue": false,
-      "status": "zajeta"
+      "status": "public"
      },
      {
       "date": "2026-12-30",
       "start": "19:00",
       "end": "20:00",
-      "free": 47,
+      "free": 33,
       "queue": false,
       "status": "public"
      },
@@ -355,7 +355,7 @@
       "date": "2026-12-30",
       "start": "20:15",
       "end": "21:15",
-      "free": 52,
+      "free": 46,
       "queue": false,
       "status": "public"
      },
@@ -395,7 +395,7 @@
       "date": "2026-12-31",
       "start": "10:00",
       "end": "11:00",
-      "free": 60,
+      "free": 52,
       "queue": false,
       "status": "public"
      },
@@ -419,7 +419,7 @@
       "date": "2026-12-31",
       "start": "13:30",
       "end": "14:30",
-      "free": 57,
+      "free": 42,
       "queue": false,
       "status": "public"
      },
@@ -435,9 +435,17 @@
       "date": "2026-12-31",
       "start": "16:15",
       "end": "17:15",
-      "free": null,
+      "free": 60,
       "queue": false,
-      "status": "zajeta"
+      "status": "public"
+     },
+     {
+      "date": "2026-12-31",
+      "start": "17:30",
+      "end": "18:30",
+      "free": 60,
+      "queue": false,
+      "status": "public"
      },
      {
       "date": "2027-01-01",
@@ -499,25 +507,25 @@
       "date": "2027-01-01",
       "start": "15:00",
       "end": "16:00",
-      "free": null,
+      "free": 60,
       "queue": false,
-      "status": "zajeta"
+      "status": "public"
      },
      {
       "date": "2027-01-01",
       "start": "16:15",
       "end": "17:15",
-      "free": null,
+      "free": 60,
       "queue": false,
-      "status": "zajeta"
+      "status": "public"
      },
      {
       "date": "2027-01-01",
       "start": "17:30",
       "end": "18:30",
-      "free": null,
+      "free": 60,
       "queue": false,
-      "status": "zajeta"
+      "status": "public"
      },
      {
       "date": "2027-01-01",
@@ -905,22 +913,6 @@
      },
      {
       "date": "2027-01-05",
-      "start": "16:15",
-      "end": "17:15",
-      "free": null,
-      "queue": false,
-      "status": "zajeta"
-     },
-     {
-      "date": "2027-01-05",
-      "start": "17:30",
-      "end": "18:30",
-      "free": null,
-      "queue": false,
-      "status": "zajeta"
-     },
-     {
-      "date": "2027-01-05",
       "start": "19:00",
       "end": "20:00",
       "free": 60,
@@ -1011,17 +1003,17 @@
       "date": "2027-01-06",
       "start": "16:15",
       "end": "17:15",
-      "free": null,
+      "free": 60,
       "queue": false,
-      "status": "zajeta"
+      "status": "public"
      },
      {
       "date": "2027-01-06",
       "start": "17:30",
       "end": "18:30",
-      "free": null,
+      "free": 60,
       "queue": false,
-      "status": "zajeta"
+      "status": "public"
      },
      {
       "date": "2027-01-06",
@@ -1113,22 +1105,6 @@
      },
      {
       "date": "2027-01-07",
-      "start": "16:15",
-      "end": "17:15",
-      "free": null,
-      "queue": false,
-      "status": "zajeta"
-     },
-     {
-      "date": "2027-01-07",
-      "start": "17:30",
-      "end": "18:30",
-      "free": null,
-      "queue": false,
-      "status": "zajeta"
-     },
-     {
-      "date": "2027-01-07",
       "start": "19:00",
       "end": "20:00",
       "free": 60,
@@ -1206,30 +1182,6 @@
       "free": 60,
       "queue": false,
       "status": "public"
-     },
-     {
-      "date": "2027-01-08",
-      "start": "15:00",
-      "end": "16:00",
-      "free": null,
-      "queue": false,
-      "status": "zajeta"
-     },
-     {
-      "date": "2027-01-08",
-      "start": "16:15",
-      "end": "17:15",
-      "free": null,
-      "queue": false,
-      "status": "zajeta"
-     },
-     {
-      "date": "2027-01-08",
-      "start": "17:30",
-      "end": "18:30",
-      "free": null,
-      "queue": false,
-      "status": "zajeta"
      },
      {
       "date": "2027-01-08",
@@ -1453,7 +1405,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-29T12:43:16+01:00"
+    "fetched_at": "2026-12-29T20:13:09+01:00"
    },
    "note": "Sesje dla klientów indywidualnych wg harmonogramu (przerwy między sesjami); w dni powszednie dodatkowa dłuższa przerwa ok. 14:30-19:00"
   },
@@ -1499,7 +1451,7 @@
    },
    "hours_note": "Ostatnie wejście na 1 h przed zamknięciem",
    "source_url": "https://ice-park.pl/karty-sportowe/",
-   "checked_at": "2026-12-29T12:43:16+01:00",
+   "checked_at": "2026-12-29T20:13:09+01:00",
    "open_now": true,
    "today_hours": "09:00–21:00",
    "congestion": {
@@ -1513,7 +1465,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-29T12:43:16+01:00"
+    "fetched_at": "2026-12-29T20:13:09+01:00"
    },
    "note": "Ostatnie wejście na 1 h przed zamknięciem"
   },
@@ -1530,7 +1482,7 @@
    "weekly_hours": null,
    "hours_note": "Godziny ślizgawek publicznych zmienne w zależności od treningów i meczów — sprawdź aktualny tydzień na stronie ZIS",
    "source_url": "https://zis.krakow.pl/lodowisko-cracovii/",
-   "checked_at": "2026-12-29T12:43:16+01:00",
+   "checked_at": "2026-12-29T20:13:09+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1544,7 +1496,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-29T12:43:16+01:00"
+    "fetched_at": "2026-12-29T20:13:09+01:00"
    },
    "note": "Godziny ślizgawek publicznych zmienne w zależności od treningów i meczów — sprawdź aktualny tydzień na stronie ZIS"
   },
@@ -1590,8 +1542,8 @@
    },
    "hours_note": "Wejścia co 45 min; w ferie i święta jak w weekendy",
    "source_url": "https://nck.krakow.pl/",
-   "checked_at": "2026-12-29T12:43:16+01:00",
-   "open_now": false,
+   "checked_at": "2026-12-29T20:13:09+01:00",
+   "open_now": true,
    "today_hours": "13:00–20:30",
    "congestion": {
     "score": null,
@@ -1616,7 +1568,7 @@
    "weekly_hours": null,
    "hours_note": "Obiekt sezonowy — aktualne godziny publikuje TAURON Arena w komunikatach (w poprzednich sezonach codziennie 9:00-21:00)",
    "source_url": "https://tauronarenakrakow.pl/",
-   "checked_at": "2026-12-29T12:43:16+01:00",
+   "checked_at": "2026-12-29T20:13:09+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1630,7 +1582,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-29T12:43:16+01:00"
+    "fetched_at": "2026-12-29T20:13:09+01:00"
    },
    "note": "Obiekt sezonowy — aktualne godziny publikuje TAURON Arena w komunikatach (w poprzednich sezonach codziennie 9:00-21:00)"
   },
@@ -1647,7 +1599,7 @@
    "weekly_hours": null,
    "hours_note": "Obiekt sezonowy (grudzień-luty) — godziny u operatora",
    "source_url": null,
-   "checked_at": "2026-12-29T12:43:16+01:00",
+   "checked_at": "2026-12-29T20:13:09+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1661,7 +1613,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-29T12:43:16+01:00"
+    "fetched_at": "2026-12-29T20:13:09+01:00"
    },
    "note": "Obiekt sezonowy (grudzień-luty) — godziny u operatora"
   },
@@ -1678,7 +1630,7 @@
    "weekly_hours": null,
    "hours_note": "Obiekt sezonowy przy Miasteczku Studenckim AGH — godziny u operatora",
    "source_url": null,
-   "checked_at": "2026-12-29T12:43:16+01:00",
+   "checked_at": "2026-12-29T20:13:09+01:00",
    "open_now": null,
    "today_hours": null,
    "congestion": {
@@ -1692,7 +1644,7 @@
     "live": null,
     "typical_today": null,
     "peak_hour": null,
-    "fetched_at": "2026-12-29T12:43:16+01:00"
+    "fetched_at": "2026-12-29T20:13:09+01:00"
    },
    "note": "Obiekt sezonowy przy Miasteczku Studenckim AGH — godziny u operatora"
   }
